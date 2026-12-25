@@ -25,6 +25,7 @@ A curated, privacy-first reference of lightweight **client-side web calculators*
 | [Aquarium Gallon Calculator](https://aquariumgalloncalculator.com) | Aquariums | Tank volume in gallons/liters by geometry and glass dimensions |
 | [Blur Faces in Photos](https://blurfacesinphotos.com) | Privacy & Image | 100% client-side browser face blurring with zero server uploads |
 | [Song Mashup Maker](https://songmashupmaker.app) | Audio & Creative | Browser-based BPM/key alignment and song mashup studio |
+| [GamerTools](https://gamertools.net/) | Gaming | Free in-browser calculators and tools for games such as Minecraft, Valheim and Stardew Valley |
 
 ---
 
