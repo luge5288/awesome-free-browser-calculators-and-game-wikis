@@ -17,6 +17,7 @@ A curated, privacy-first reference of lightweight **client-side web calculators*
 | [401k Formula](https://401kformula.com) | Retirement & Finance | 401(k) compound growth, employer match & contribution projection |
 | [Veterans Calculator](https://veteranscalculator.com) | VA & Benefits | VA disability combined rating math & bilateral factor breakdown |
 | [Hourly Rate Calculator](https://hourlyra.com) | Salary & Freelance | Convert annual salary, freelance billables, and overtime to hourly rates |
+| [Gravel Calculator](https://gravel-calculator-six.vercel.app/) | Home & Auto | Tons, cubic yards and bags of gravel for a driveway, path or patio from area and depth |
 | [Repair Cost Calculator](https://repaircalc.com) | Home & Auto | Quick repair vs. replacement cost estimation |
 | [Days Between Dates](https://daysbetween.net) | Date & Time | Exact calendar days, business days, and countdown intervals |
 | [Time Card Calculator](https://gettimecardcalculator.com) | Payroll & Work | Weekly hours, break deductions, and overtime timesheet math |
